@@ -296,15 +296,6 @@
 
 ---
 
-<div align="center">
-
-<h3>⚡ BUILD → BREAK → LEARN → SHIP → REPEAT</h3>
-
-**If it can be built, I probably want to build it.**
-
-<br />
-
-</div>
 
 <div align="center">
   <img
