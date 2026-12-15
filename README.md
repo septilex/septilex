@@ -283,7 +283,26 @@
 
 ## 🧩 Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-septilex29-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/septilex29/) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/prajitmnht)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://github.com/septilex">
+          <img src="./assets/github.jpg" height="140" alt="GitHub - septilex" />
+        </a>
+        <br />
+        <sub><strong>GitHub</strong></sub>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://leetcode.com/u/septilex29/">
+          <img src="./assets/leetcode.png" height="140" alt="LeetCode - septilex29" />
+        </a>
+        <br />
+        <sub><strong>LeetCode</strong></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 
