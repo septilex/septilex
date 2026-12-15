@@ -281,28 +281,35 @@
 
 ---
 
-## 🧩 Coding Profiles
+<h1><font face="Syne"><big>🧩C</big>ODING <big>P</big>ROFILES</font></h1>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <a href="https://github.com/septilex">
-          <img src="./assets/github.jpg" height="140" alt="GitHub - septilex" />
-        </a>
-        <br />
-        <sub><strong>GitHub</strong></sub>
-      </td>
-      <td align="center" valign="middle">
-        <a href="https://leetcode.com/u/septilex29/">
-          <img src="./assets/leetcode.png" height="140" alt="LeetCode - septilex29" />
-        </a>
-        <br />
-        <sub><strong>LeetCode</strong></sub>
-      </td>
-    </tr>
-  </table>
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/septilex">
+        <img
+          src="./assets/github.jpg"
+          width="100%"
+          alt="GitHub Profile"
+        />
+      </a>
+      <br/>
+      <strong>GitHub ↗</strong>
+    </td>
+
+    <td width="50%" align="center" valign="middle">
+      <a href="https://leetcode.com/u/septilex29/">
+        <img
+          src="./assets/leetcode.png"
+          width="100%"
+          alt="LeetCode Profile"
+        />
+      </a>
+      <br/>
+      <strong>LeetCode ↗</strong>
+    </td>
+  </tr>
+</table>
 
 
 
