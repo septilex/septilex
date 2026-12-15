@@ -267,7 +267,7 @@
 
 ---
 
-<h1><font face="Syne"><big>🧩C</big>ODING <big>P</big>ROFILES</font></h1>
+<h1><font face="Syne"><big>🧩P</big>ROFILES</font></h1>
 
 <table width="100%">
   <tr>
