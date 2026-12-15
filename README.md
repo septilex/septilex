@@ -32,6 +32,7 @@
 </div>
 
 ---
+
 <p align="center">
   <font size="5">
     Some people have a plan. I have a keyboard, a mild SUPERIORITY complex, and absolutely ZERO patience for blah blah blaaahhh. ⌨️
@@ -39,10 +40,8 @@
     Anyway, I'm Prajit, a third-year student, Claude-obsessed, and occasionally call it engineering. Your next favourite hire, perhaps. 😏
   </font>
 </p>
+
 ---
-
-
-
 
 <h1><font face="Syne"><big>🧰T</big>ECH <big>S</big>TACK</font></h1>
 
@@ -89,8 +88,7 @@
   </tr>
 </table>
 
-
-## ⚡ AI / Engineering Capabilities
+<h1><font face="Syne"><big>⚡A</big>I / <big>E</big>NGINEERING <big>C</big>APABILITIES</font></h1>
 
 | Area | What I Build |
 | :-- | :-- |
@@ -115,7 +113,7 @@
       <ul>
         <li>🫀 Cardiovascular risk prediction</li>
         <li>🤖 Machine learning powered assessment</li>
-        <li>⚡ Fast and responsive interface</li>
+        <li>⚡ 3D Heart Anatomy Explorer</li>
         <li>🧠 Intelligent risk analysis</li>
         <li>🌐 Full-stack AI application</li>
       </ul>
@@ -266,44 +264,23 @@
 
 ---
 
-<h1><font face="Syne"><big>🎓C</big>ERTIFICATIONS & <big>T</big>RAINING</font></h1>
-
-| Provider | Credential |
-| :-- | :-- |
-| **Google** | ![](https://img.shields.io/badge/Google-AI_Essentials-4285F4?style=for-the-badge) ![](https://img.shields.io/badge/Google-AI_Fundamentals-4285F4?style=for-the-badge) |
-| **NVIDIA** | ![](https://img.shields.io/badge/NVIDIA-Generative_AI-76B900?style=for-the-badge) ![](https://img.shields.io/badge/NVIDIA-Prompt_Engineering-76B900?style=for-the-badge) |
-| **JPMorgan Chase** | ![](https://img.shields.io/badge/JPMorgan-Software_Engineering_Simulation-005EB8?style=for-the-badge) |
-| **Full-Stack Development** | ![](https://img.shields.io/badge/MERN-Full_Stack-10B981?style=for-the-badge) |
 
 ---
 
-
-
----
-
-
-<h1><font face="Georgia"><big>🧩C</big>ODING <big>P</big>ROFILES</font></h1>
+<h1><font face="Syne"><big>🧩C</big>ODING <big>P</big>ROFILES</font></h1>
 
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/septilex">
-        <img
-          src="./assets/github.jpg"
-          width="100%"
-          alt="GitHub Profile"
-        />
+        <img src="./assets/github.jpg" width="100%" alt="GitHub Profile" />
       </a>
       <br/>
       <strong>GitHub ↗</strong>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://leetcode.com/u/septilex29/">
-        <img
-          src="./assets/leetcode.png"
-          width="100%"
-          alt="LeetCode Profile"
-        />
+        <img src="./assets/leetcode.png" width="100%" alt="LeetCode Profile" />
       </a>
       <br/>
       <strong>LeetCode ↗</strong>
@@ -311,11 +288,7 @@
   </tr>
 </table>
 
-
-
-
-
-## 🐍 Contribution Activity
+<h1><font face="Syne"><big>🐍C</big>ONTRIBUTION <big>A</big>CTIVITY</font></h1>
 
 <div align="center">
   <img src="./assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution activity snake for @septilex" />
@@ -325,10 +298,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=septilex&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-wordmark-2&mode=light" />
-  <img src="https://www.gitskins.com/api/section/wordmark?username=septilex&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-wordmark-2&mode=dark" width="100%" alt="Prajit ASCII wordmark" />
-</picture>
+
 
 <h3>⚡ BUILD → BREAK → LEARN → SHIP → REPEAT</h3>
 
@@ -336,9 +306,6 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-social-6&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-social-6&mode=dark" width="100%" alt="Prajit GitHub social visual" />
-</picture>
+
 
 </div>
