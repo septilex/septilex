@@ -160,6 +160,29 @@ and occasionally call it engineering.
 <table width="100%">
   <tr>
     <td width="55%" valign="middle">
+      <h3><font face="Syne">🧠 <big>N</big>EURATRACE</font></h3>
+      <p><strong>Interactive handwritten digit classifier that shows how a neural network thinks, neuron by neuron.</strong></p>
+      <ul>
+        <li>✍️ Live predictions as you draw numbers from 0 to 99</li>
+        <li>🔍 Inspect the weights and math behind every neuron</li>
+        <li>🧮 Backpropagation and Adam written from scratch in NumPy</li>
+        <li>🎯 97.78% accuracy on held-out test images</li>
+        <li>📈 Replay of all 45 training epochs</li>
+      </ul>
+      <p><strong>Stack:</strong> <code>Python</code> <code>NumPy</code> <code>JavaScript</code> <code>Canvas</code> <code>HTML</code> <code>CSS</code></p>
+      <p><strong>Repository:</strong> <a href="https://github.com/septilex/NeuraTrace">NeuraTrace ↗</a></p>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <a href="https://github.com/septilex/NeuraTrace"><img src="./assets/NeuraTrace.png" width="100%" alt="NeuraTrace reading a handwritten 69" /></a>
+    </td>
+  </tr>
+</table>
+
+<hr/>
+
+<table width="100%">
+  <tr>
+    <td width="55%" valign="middle">
       <h3><font face="Syne">🎨 <big>V</big>ELARI</font></h3>
       <p><strong>Interactive generative art playground where code becomes visual expression.</strong></p>
       <ul>
