@@ -272,11 +272,11 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/septilex">
-        <img src="./assets/github.jpg" width="100%" alt="GitHub Profile" />
+      <a href="https://www.linkedin.com/in/prajit-balaji-kalidindi-2b706a36a/">
+        <img src="./assets/Linkedin.png" width="100%" alt="LinkedIn Profile" />
       </a>
       <br/>
-      <strong>GitHub ↗</strong>
+      <strong>LinkedIn ↗</strong>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://leetcode.com/u/septilex29/">
