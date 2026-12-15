@@ -9,9 +9,6 @@
 
   <br />
 
-  <!-- GitSkins Profile Card -->
-<div align="center">
-
 <a href="https://prajith-balaji-portfolio.vercel.app/">
   <img
     src="./assets/portfolio-banner.webp"
@@ -20,16 +17,19 @@
   />
 </a>
 
+</div>
+
 ---
 
-## 👋 About Me
-
-> **Engineer by day, builder by night.** I'm a B.Tech CSE (AI) student at **SRM University-AP** who loves turning ideas into shipped products, especially at the intersection of **Generative AI, developer tools and full-stack engineering**.
-
-* 🎓 Pursuing **B.Tech in Computer Science (AI)** with an **8.91 CGPA**
-* 🤖 Building **LLM-powered apps, RAG pipelines and AI agents**
-* 🌐 Shipping full-stack products with **React, Next.js, Node.js and FastAPI**
-* 📍 Based in **Bangalore, India**
+<div align="center">
+  <a href="https://prajith-balaji-portfolio.vercel.app/">
+    <img
+      src="./assets/Check_This_Out_GIF_by_Angry_Birds_V2.gif"
+      width="320"
+      alt="Click Up Angry Birds - Visit Prajit's Portfolio"
+    />
+  </a>
+</div>
 
 ---
 
