@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -13,15 +13,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: septilex
-          outputs: |
-            dist/snake.svg
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: snake-output
-          build_dir: dist
+      - name: Generate contribution snake SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: septilex
+          SNAKE_OUTPUT: assets/contribution-snake.svg
+        run: python3 .github/scripts/generate_snake.py
+
+      - name: Commit and push updated visualization
+        run: |
+          if [ -n "$(git status --porcelain assets/contribution-snake.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/contribution-snake.svg
+            git commit -m "chore(snake): update contribution activity visualization"
+            git push
+          else
+            echo "No changes to contribution-snake.svg"
+          fi

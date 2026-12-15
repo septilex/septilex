@@ -315,34 +315,11 @@
 
 
 
-## 🎯 Current Focus
+## 🐍 Contribution Activity
 
-```yaml
-learning:
-  - Generative AI
-  - AI Agents
-  - Retrieval Augmented Generation
-  - System Design
-
-building:
-  - AI Developer Tools
-  - RAG Platforms
-  - Full Stack AI Products
-  - Intelligent SaaS Products
-
-exploring:
-  - Multi Agent Systems
-  - LLM Evaluation
-  - AI Infrastructure
-  - Production AI Systems
-
-open_to:
-  - Software Engineering Internships
-  - AI / ML Engineering Opportunities
-  - Open Source
-  - Collaborations
-  - Hackathons
-```
+<div align="center">
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution activity snake for @septilex" />
+</div>
 
 ---
 
