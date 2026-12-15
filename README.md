@@ -281,6 +281,7 @@
 
 ---
 
+
 <h1><font face="Syne"><big>🧩C</big>ODING <big>P</big>ROFILES</font></h1>
 
 <table width="100%">
@@ -296,7 +297,6 @@
       <br/>
       <strong>GitHub ↗</strong>
     </td>
-
     <td width="50%" align="center" valign="middle">
       <a href="https://leetcode.com/u/septilex29/">
         <img
@@ -310,6 +310,7 @@
     </td>
   </tr>
 </table>
+
 
 
 
