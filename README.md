@@ -36,13 +36,13 @@
 <div align="center">
 
 <h2>
-Some people have a plan. I have a keyboard, a mild
+Some people have a plan... I have a keyboard, a mild
 <strong>SUPERIORITY complex</strong>, and absolutely
 <strong>ZERO patience</strong> for blah blah blaaahhh. ⌨️
 <br/><br/>
-Anyway, I'm Prajit — a third-year student, Claude-obsessed,
+Anyway, I'm Prajit — a third-year student, CLAUDE-obsessed,
 and occasionally call it engineering.
-<strong>Your next favourite hire, perhaps.</strong> 😏
+<strong>Your next FAVOURITE hire, perhaps.</strong> 😏
 </h2>
 
 </div>
