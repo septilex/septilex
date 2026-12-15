@@ -1,5 +1,17 @@
 <div align="center">
 
+  <!-- Dog GIF -->
+  <img
+    src="https://media3.giphy.com/media/Dh5q0sShxgp13DwrvG/giphy.gif"
+    width="100%"
+    alt="Dog working on a laptop"
+  />
+
+  <br />
+
+  <!-- GitSkins Profile Card -->
+<div align="center">
+
 <a href="https://prajith-balaji-portfolio.vercel.app/">
   <img
     src="./assets/portfolio-banner.webp"
@@ -7,22 +19,6 @@
     alt="Visit Prajit's Portfolio"
   />
 </a>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Syne&size=24&pause=1000&color=F6C445&center=true&vCenter=true&width=1000&lines=%F0%9F%A4%96+AI+Product+Engineer;%E2%9C%A8+Generative+AI+Builder;%F0%9F%8C%90+Open+Source+Enthusiast;%F0%9F%9B%A0%EF%B8%8F+Engineer+by+Day%2C+Builder+by+Night;%F0%9F%9B%91+404%3A+Sleep+Schedule+Not+Found;%F0%9F%94%A5+I+Love+Burning+Tokens" alt="Typing animation" />
-
-<br />
-
-![](https://img.shields.io/badge/B.Tech-CSE\(AI\)-B7791F?style=for-the-badge)
-![](https://img.shields.io/badge/CGPA-8.91-F6C445?style=for-the-badge)
-![](https://img.shields.io/badge/SRM--AP-Amaravati-D4A017?style=for-the-badge)
-![](https://img.shields.io/badge/Location-Bangalore-A66A00?style=for-the-badge)
-
-<a href="https://prajith-balaji-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-B7791F?style=for-the-badge" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/prajit-balaji-kalidindi-2b706a36a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-D4A017?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:prajitk299@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-F6C445?style=for-the-badge" alt="Email"></a> <a href="https://github.com/septilex"><img src="https://img.shields.io/badge/GitHub-Follow-A66A00?style=for-the-badge" alt="GitHub"></a>
-
-![](https://komarev.com/ghpvc/?username=septilex\&style=for-the-badge\&color=B7791F)
-
-<br />
-</div>
 
 ---
 
