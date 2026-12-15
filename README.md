@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="./prajit_banner_gold_exact.svg" width="100%" alt="Prajit Balaji K" />
+<a href="https://prajith-balaji-portfolio.vercel.app/">
+  <img
+    src="./assets/portfolio-banner.webp"
+    width="100%"
+    alt="Visit Prajit's Portfolio"
+  />
+</a>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Syne&size=24&pause=1000&color=F6C445&center=true&vCenter=true&width=1000&lines=%F0%9F%A4%96+AI+Product+Engineer;%E2%9C%A8+Generative+AI+Builder;%F0%9F%8C%90+Open+Source+Enthusiast;%F0%9F%9B%A0%EF%B8%8F+Engineer+by+Day%2C+Builder+by+Night;%F0%9F%9B%91+404%3A+Sleep+Schedule+Not+Found;%F0%9F%94%A5+I+Love+Burning+Tokens" alt="Typing animation" />
 
