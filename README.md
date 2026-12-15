@@ -32,73 +32,63 @@
 </div>
 
 ---
-
-## 🚀 Open To
-
-| | Opportunity |
-| :-: | :-- |
-| 💻 | **Software Engineering Internships** |
-| 🤖 | **AI / ML Engineering Opportunities** |
-| 🧠 | **Generative AI & LLM Projects** |
-| 🌐 | **Open Source Collaborations** |
-| 🛠️ | **Hackathons & Builder Communities** |
-
+<p align="center">
+  <font size="5">
+    Some people have a plan. I have a keyboard, a mild SUPERIORITY complex, and absolutely ZERO patience for blah blah blaaahhh. ⌨️
+    <br/><br/>
+    Anyway, I'm Prajit, a third-year student, Claude-obsessed, and occasionally call it engineering. Your next favourite hire, perhaps. 😏
+  </font>
+</p>
 ---
 
-## 🧰 Tech Stack
 
-<table>
-<tr>
-<td width="180"><b>Languages</b></td>
-<td>
 
-[![My Skills](https://skillicons.dev/icons?i=java,python,javascript,typescript,cpp)](https://skillicons.dev)
 
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
+<h1><font face="Syne"><big>🧰T</big>ECH <big>S</big>TACK</font></h1>
 
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css)](https://skillicons.dev)
-
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,fastapi)](https://skillicons.dev)
-
-</td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td>
-
-[![My Skills](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis)](https://skillicons.dev)
-
-</td>
-</tr>
-<tr>
-<td><b>AI / GenAI</b></td>
-<td>
-
-`LLMs` `RAG` `Prompt Engineering` `AI Agents` `AI Workflows` `LLM Applications`
-
-</td>
-</tr>
-<tr>
-<td><b>Cloud, DevOps & Tooling</b></td>
-<td>
-
-[![My Skills](https://skillicons.dev/icons?i=git,github,docker,vercel,vscode)](https://skillicons.dev)
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="180"><strong>LANGUAGES</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,cpp" height="42" alt="Java, Python, JavaScript, TypeScript and C++" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>FRONTEND</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="42" alt="React, Next.js, Tailwind CSS, HTML and CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>BACKEND</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="42" alt="Node.js, Express and FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DATABASES</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" height="42" alt="MongoDB, MySQL, PostgreSQL and Redis" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI / GENAI</strong></td>
+    <td>
+      <code>LLMs</code> &nbsp;
+      <code>RAG</code> &nbsp;
+      <code>Prompt Engineering</code> &nbsp;
+      <code>AI Agents</code> &nbsp;
+      <code>AI Workflows</code>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>CLOUD & TOOLS</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" height="42" alt="Git, GitHub, Docker, Vercel and VS Code" />
+    </td>
+  </tr>
 </table>
 
----
 
 ## ⚡ AI / Engineering Capabilities
 
@@ -232,7 +222,7 @@
 
 ---
 
-## 💼 Experience
+<h1><font face="Syne"><big>💼E</big>XPERIENCE</font></h1>
 
 <table width="100%">
   <tr>
@@ -276,7 +266,7 @@
 
 ---
 
-## 🎓 Certifications & Training
+<h1><font face="Syne"><big>🎓C</big>ERTIFICATIONS & <big>T</big>RAINING</font></h1>
 
 | Provider | Credential |
 | :-- | :-- |
@@ -287,12 +277,7 @@
 
 ---
 
-## 🏆 Achievements
 
-* 🏆 **FORTEX-36 Hackathon**: Certificate of Appreciation
-* 🎓 **Academic Performance**: 8.91 CGPA
-* 🤖 **AI Certifications**: Google & NVIDIA
-* 💻 **Open Source & Builder Projects**: Multiple shipped applications
 
 ---
 
@@ -300,42 +285,8 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-septilex29-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/septilex29/) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/prajitmnht)
 
----
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-stats-4&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-stats-4&mode=dark" width="100%" alt="Prajit Balaji Kalidindi animated GitHub statistics" />
-</picture>
-
-<br />
-
-<img src="https://gh-stats-xcards.fly.dev/stats/septilex?card=streak&theme=dark&show_avatar=false&bg_color=151515&text_color=FFFFFF&icon_color=F6C445&border_color=F6C445&accent_color=F6C445" width="100%" alt="Prajit Balaji animated GitHub contribution streak" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-stack-7&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-stack-7&mode=dark" width="100%" alt="Prajit Balaji animated language stack" />
-</picture>
-
-</div>
-
----
-
-## 🔥 Contribution Activity
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-heatmap-5&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=septilex&theme=autumn&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257694246%3Fu%3Df17c103eb3fd5cfdc78f888b86c986de652ab466%26v%3D4&v=showcase-heatmap-5&mode=dark" width="100%" alt="Prajit Balaji Kalidindi yellow and orange contribution activity" />
-</picture>
-</p>
-
----
 
 ## 🎯 Current Focus
 
