@@ -33,13 +33,19 @@
 
 ---
 
-<p align="center">
-  <font size="5">
-    Some people have a plan. I have a keyboard, a mild SUPERIORITY complex, and absolutely ZERO patience for blah blah blaaahhh. ⌨️
-    <br/><br/>
-    Anyway, I'm Prajit, a third-year student, Claude-obsessed, and occasionally call it engineering. Your next favourite hire, perhaps. 😏
-  </font>
-</p>
+<div align="center">
+
+<h2>
+Some people have a plan. I have a keyboard, a mild
+<strong>SUPERIORITY complex</strong>, and absolutely
+<strong>ZERO patience</strong> for blah blah blaaahhh. ⌨️
+<br/><br/>
+Anyway, I'm Prajit — a third-year student, Claude-obsessed,
+and occasionally call it engineering.
+<strong>Your next favourite hire, perhaps.</strong> 😏
+</h2>
+
+</div>
 
 ---
 
