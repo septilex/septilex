@@ -11,7 +11,7 @@
 
 <a href="https://prajith-balaji-portfolio.vercel.app/">
   <img
-    src="./assets/portfolio-preview.webp"
+    src="./assets/portfolio-preview.svg"
     width="100%"
     alt="Moving preview of my portfolio website. Click to open it."
   />
