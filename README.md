@@ -11,9 +11,9 @@
 
 <a href="https://prajith-balaji-portfolio.vercel.app/">
   <img
-    src="./assets/portfolio-banner.webp"
+    src="./assets/portfolio-preview.webp"
     width="100%"
-    alt="Visit Prajit's Portfolio"
+    alt="Moving preview of my portfolio website. Click to open it."
   />
 </a>
 
@@ -51,61 +51,21 @@ and occasionally call it engineering.
 
 <h1><font face="Syne"><big>🧰T</big>ECH <big>S</big>TACK</font></h1>
 
-<table width="100%">
-  <tr>
-    <td width="180"><strong>LANGUAGES</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,cpp" height="42" alt="Java, Python, JavaScript, TypeScript and C++" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>FRONTEND</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="42" alt="React, Next.js, Tailwind CSS, HTML and CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>BACKEND</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="42" alt="Node.js, Express and FastAPI" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DATABASES</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" height="42" alt="MongoDB, MySQL, PostgreSQL and Redis" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>AI / GENAI</strong></td>
-    <td>
-      <code>LLMs</code> &nbsp;
-      <code>RAG</code> &nbsp;
-      <code>Prompt Engineering</code> &nbsp;
-      <code>AI Agents</code> &nbsp;
-      <code>AI Workflows</code>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>CLOUD & TOOLS</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" height="42" alt="Git, GitHub, Docker, Vercel and VS Code" />
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg" />
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Frontend &amp; Mobile: Babel, CSS, HTML5, Next.js, React, React Native, Redux, Tailwind CSS, Three.js, Vite, Windi CSS. Backend: Express, FastAPI, Node.js. Cloud &amp; Hosting: AWS, Docker, Linux, Netlify, Render, Vercel. Languages: C, C++, Java, JavaScript, Kotlin, Nim, PowerShell, Python, Rust, TypeScript. Data &amp; AI: NumPy, OpenCV, Pandas, Plotly, Power BI. Games &amp; Hardware: NVIDIA, Raspberry Pi, Steam, Unity, Unreal Engine. Databases: Firebase, MongoDB, MySQL, Neo4j, Oracle, PostgreSQL, Redis, SQLite, Supabase. Developer Tools: Git, GitHub, GitHub Actions, GitLab CI, Jasmine, Postman, Prettier, VS Code. Design: Blender, Canva, Figma, Photoshop, Premiere Pro." />
+</picture>
 
-<h1><font face="Syne"><big>⚡A</big>I / <big>E</big>NGINEERING <big>C</big>APABILITIES</font></h1>
+<h1>⚡WHAT I CAN DO</h1>
 
-| Area | What I Build |
-| :-- | :-- |
-| 🤖 **Generative AI** | LLM-powered applications and intelligent product experiences |
-| 🧠 **RAG Systems** | Retrieval pipelines, semantic search and knowledge-based AI |
-| ⚡ **AI Product Engineering** | AI features integrated into production-oriented applications |
-| 🛠️ **Developer Tools** | AI-powered tools designed to improve developer productivity |
-| 🔗 **AI Agents** | Agentic workflows and multi-step AI systems |
-| 🌐 **Full-Stack Engineering** | End-to-end web applications and SaaS products |
-| 🎵 **Recommendation Systems** | Personalized discovery and recommendation experiences |
-| 🎨 **Creative Technology** | Interactive visual experiences and generative applications |
+<p align="center">
+  <a href="https://cardio-vanta-prod.vercel.app/chat"><img src="./assets/can-build-3d.webp" width="410" alt="I build 3D web apps. Maya, my AI guide, stands beside a 3D heart and explains how an artery gets blocked. You can turn the heart and cut it open. Built with Next.js, three.js and FastAPI." /></a>
+  <a href="https://github.com/septilex/NeuraTrace"><img src="./assets/can-train-models.webp" width="410" alt="I train AI models. A handwritten 3 goes through my neural network, which answers 3 and is 99.9% sure. The learning is coded by hand in NumPy, and it got 97.78% of unseen test digits right." /></a>
+  <a href="https://kadence-musicz.vercel.app/"><img src="./assets/can-design-apps.webp" width="410" alt="I design app interfaces. Kadence, a music app where you pick a chart, play the previews and find your next favourite song. Built with Next.js, React and Tailwind CSS." /></a>
+  <a href="https://github.com/webpack/webpack-bundle-analyzer/pull/769"><img src="./assets/can-build-dev-tools.webp" width="410" alt="I build developer tools. My new feature for webpack-bundle-analyzer shows build errors and warnings inside its report. In review now. Built with JavaScript, Preact and Jest." /></a>
+</p>
+
+<p align="center"><sub>Click a card to see the real thing. Heart shape: BodyParts3D, CC BY 4.0.</sub></p>
 
 ---
 
